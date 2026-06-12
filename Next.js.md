@@ -13,7 +13,7 @@ React만으로 구현하기 어려운 SSR, Routing, SEO, API 등을 쉽게 구�
 - Streaming
 - Server Component
 - Route Handler
-- Middleware
+- Middleware(Proxy)
 - Server Action
 
 ---
