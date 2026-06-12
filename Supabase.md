@@ -28,17 +28,13 @@ PostgreSQL 기반의 Backend as a Service(BaaS) 플랫폼이다.
 
 ```txt
 Client
-
 ↓
-
 Supabase SDK
-
 ↓
-
+Auth
+↓
 Supabase
-
 ↓
-
 PostgreSQL
 ```
 
@@ -48,13 +44,9 @@ PostgreSQL
 
 ```txt
 PostgreSQL
-
 +
-
 Auth
-
 +
-
 Storage
 ```
 
@@ -104,6 +96,14 @@ Server Only
 간단한 서비스 ⭕
 
 대규모 서비스 △
+```
+
+> 서비스 규모가 커지면 NestJS, Spring 등을 고려한다.
+
+### 4. Storage를 DB처럼 사용 금지
+
+```txt
+파일 저장 용도로만 사용한다.
 ```
 
 ---
@@ -174,6 +174,7 @@ PostgreSQL
 - Auth.js
 - Prisma
 - Next.js
+- Storage
 
 ---
 
@@ -183,3 +184,4 @@ PostgreSQL
 - Edge Functions
 - Realtime Channel
 - Database Trigger
+- Multi Tenant
