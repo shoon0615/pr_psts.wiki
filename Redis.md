@@ -30,9 +30,7 @@
 
 ```txt id="tjqg93"
 Cache
-
 Session
-
 Distributed Lock
 ```
 
@@ -103,11 +101,8 @@ Redis 저장
 
 ```txt id="6d1u6z"
 게시글 목록
-
 상품 목록
-
 공통 코드
-
 메인 화면
 ```
 
@@ -157,9 +152,7 @@ TTL
 
 ```txt id="4ywzqj"
 인증번호
-
 이메일 인증
-
 임시 토큰
 ```
 
@@ -171,9 +164,7 @@ TTL
 
 ```txt id="xvn9pj"
 동시 주문
-
 동시 결제
-
 동시 쿠폰
 ```
 
@@ -197,9 +188,7 @@ Lock 해제
 
 ```txt id="a7r8xp"
 재고 차감
-
 쿠폰 발급
-
 포인트 사용
 ```
 
@@ -231,9 +220,7 @@ Subscriber
 
 ```txt id="f9d3yx"
 채팅
-
 알림
-
 이벤트
 ```
 
@@ -255,9 +242,7 @@ Subscriber
 
 ```txt id="6uvyjp"
 Cache
-
 Session
-
 Lock
 ```
 
@@ -270,6 +255,8 @@ Lock
 ```txt id="8uk2qf"
 무한 저장
 ```
+
+> 만료 시간을 반드시 고려한다.
 
 ---
 
@@ -287,13 +274,10 @@ TTL 설정
 
 ```txt id="kq4x6u"
 이미지
-
 파일
 ```
 
----
-
-메모리 낭비
+> 메모리 낭비
 
 ---
 
@@ -307,9 +291,7 @@ Lock
 해제 안 함
 ```
 
----
-
-서비스 장애 가능
+> 서비스 장애 발생 가능
 
 ---
 
@@ -321,22 +303,7 @@ Lock
 | TTL 누락            | 만료 설정          |
 | Lock 미해제         | finally 처리       |
 | 큰 데이터 저장      | 최소 데이터만 저장 |
-
----
-
-## Redis + PostgreSQL
-
-```txt id="j5x9qk"
-Request
-↓
-Redis
-↓
-없음
-↓
-PostgreSQL
-↓
-Redis 저장
-```
+| 데이터 변경         | 캐시 갱신 필요     |
 
 ---
 
@@ -344,9 +311,7 @@ Redis 저장
 
 ```txt id="0a7u5r"
 Spring Cache
-
 Spring Session
-
 Redis
 ```
 
@@ -368,5 +333,4 @@ Redis
 | Spring Cache   | 캐시 추상화      |
 | Spring Session | 세션 저장        |
 | Redisson       | Distributed Lock |
-| Stream         | 메시지 큐        |
-| Cluster        | 분산 환경        |
+| BullMQ         | 메시지 큐        |
