@@ -1,5 +1,7 @@
 가장 널리 사용되는 오픈소스 관계형 데이터베이스(RDBMS)
 
+Prisma, Supabase, Spring Boot와 자주 함께 사용된다.
+
 ---
 
 ## 주요 기능
