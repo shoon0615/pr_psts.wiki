@@ -88,9 +88,7 @@ Signature
 
 ```txt
 userId
-
 email
-
 role
 ```
 
@@ -100,9 +98,7 @@ role
 
 ```txt
 password
-
 socialNumber
-
 secret
 ```
 
@@ -151,70 +147,6 @@ Refresh Token
 
 ---
 
-## Access Token
-
-목적
-
-```txt
-API 인증
-```
-
----
-
-특징
-
-```txt
-짧은 수명
-
-자주 사용
-```
-
----
-
-예시
-
-```txt
-15분
-
-30분
-
-1시간
-```
-
----
-
-## Refresh Token
-
-목적
-
-```txt
-Access 재발급
-```
-
----
-
-특징
-
-```txt
-긴 수명
-
-재로그인 방지
-```
-
----
-
-예시
-
-```txt
-7일
-
-14일
-
-30일
-```
-
----
-
 ## Spring Security + JWT
 
 ```txt
@@ -231,75 +163,20 @@ Controller
 
 ---
 
-## Claims 패턴
-
-### 저장
-
-```txt
-id
-
-email
-
-role
-```
-
----
-
-### 저장하지 않음
-
-```txt
-password
-
-address
-
-phone
-```
-
----
-
 ## 주의사항
 
-### JWT는 암호화가 아니다
+### 1. Payload에 민감 정보 저장 금지
 
-❌
+JWT는 암호화가 아니다.
 
-```txt
-JWT
-=
-암호화
-```
+> Payload는 누구나 읽을 수 있음
 
----
+### 2. Access Token을 길게 설정 금지
 
-⭕
+❌ 30일
+⭕ 15분 ~ 1시간
 
-```txt
-JWT
-=
-서명(Signature)
-```
-
----
-
-### Access Token을 길게 설정 금지
-
-❌
-
-```txt
-30일
-```
-
----
-
-⭕
-
-```txt
-15분 ~ 1시간
-```
-
----
-
-### Refresh Token 없이 운영 주의
+### 3. Refresh Token 없이 운영 주의
 
 ```txt
 만료
@@ -309,32 +186,9 @@ JWT
 
 반복 발생
 
----
+### 4. LocalStorage 저장 지양
 
-### 민감 정보 저장 금지
-
-❌
-
-```txt
-password
-
-bankAccount
-```
-
----
-
-Payload는 누구나 읽을 수 있음
-
----
-
-## 자주 하는 실수
-
-| 실수                   | 해결             |
-| ---------------------- | ---------------- |
-| JWT를 암호화라고 생각  | Signature 이해   |
-| 민감 정보 저장         | 최소 정보만 저장 |
-| Access Token 장기 사용 | Refresh 분리     |
-| Refresh Token 미구현   | 재발급 구조 추가 |
+XSS 위험
 
 ---
 
@@ -401,3 +255,4 @@ Access 재발급
 | Black List       | 토큰 무효화  |
 | OAuth2 + JWT     | 소셜 로그인  |
 | RBAC             | 권한 관리    |
+| OpenID Connect   | 사용자 인증  |
