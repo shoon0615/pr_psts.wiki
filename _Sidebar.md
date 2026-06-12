@@ -26,8 +26,26 @@
 
 ---
 
+## DB
+
+- [[PostgreSQL]]
+- [[Redis]]
+
+---
+
 ## Infra
 
 - [[Docker]]
-- [[Git]]
 - [[DevContainer]]
+- [[Git]]
+- [[Kubernetes]]
+
+---
+
+## Engineering
+
+- [[Architecture]]
+- [[Testing]]
+- [[TDD]]
+- [[MSW]]
+- [[Playwright]]
