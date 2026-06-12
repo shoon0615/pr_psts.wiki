@@ -4,7 +4,9 @@
 
 ---
 
-## Frontend
+<details>
+<summary>Frontend</summary>
+<div markdown="1">
 
 - [[React]]
 - [[TypeScript]]
@@ -15,9 +17,14 @@
 - [[Auth.js]]
 - [[Zustand]]
 
+</div>
+</details>
+
 ---
 
-## Backend
+<details>
+<summary>Backend</summary>
+<div markdown="1">
 
 - [[Spring]]
 - [[Monorepo]]
@@ -30,18 +37,41 @@
 - [[Supabase]]
 - [[NestJS]]
 
+</div>
+</details>
+
 ---
 
-## DB
+<details>
+<summary>DB</summary>
+<div markdown="1">
 
 - [[PostgreSQL]]
 - [[MySQL]]
 - [[Oracle]]
 - [[Redis]]
 
+</div>
+</details>
+
 ---
 
-## Infra
+<details>
+<summary>Message</summary>
+<div markdown="1">
+
+- [[RabbitMQ]]
+- [[BullMQ]]
+- [[Kafka]]
+
+</div>
+</details>
+
+---
+
+<details>
+<summary>Infra</summary>
+<div markdown="1">
 
 - [[Docker]]
 - [[DevContainer]]
@@ -49,9 +79,14 @@
 - [[Nginx]]
 - [[Kubernetes]]
 
+</div>
+</details>
+
 ---
 
-## Engineering
+<details>
+<summary>Engineering</summary>
+<div markdown="1">
 
 - [[Architecture]]
 - [[Testing]]
@@ -59,3 +94,6 @@
 - [[MSW]]
 - [[Playwright]]
 - [[Cypress]]
+
+</div>
+</details>
