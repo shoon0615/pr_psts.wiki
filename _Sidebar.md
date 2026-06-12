@@ -1,43 +1,33 @@
 # Wiki
 
-## Start
-
 - [[Home]]
-- [[Project]]
+
+---
 
 ## Frontend
 
-- [[Next.js]]
+- [[React]]
 - [[TypeScript]]
+- [[Next.js]]
+- [[React Query]]
+- [[RHF]]
+- [[Zod]]
+- [[Auth.js]]
+- [[Zustand]]
 
-## Architecture
-
-- [[Architecture]]
-- [[Query]]
-- [[Search]]
-- [[Form]]
-- [[State]]
-
-## Authentication
-
-- [[Auth]]
+---
 
 ## Backend
 
+- [[Spring]]
+- [[Security]]
+- [[JWT]]
 - [[Prisma]]
-- [[NestJS]]
-- [[Spring Boot]]
 
-## Testing
+---
 
-- [[Testing]]
+## Infra
 
-## Deployment
-
-- [[Deployment]]
-
-## Examples
-
-- [[Snack CRUD]]
-- [[Member CRUD]]
-- [[Board CRUD]]
+- [[Docker]]
+- [[Git]]
+- [[DevContainer]]
