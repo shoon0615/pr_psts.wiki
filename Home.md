@@ -80,6 +80,7 @@ FAQ
 - [[Docker]]
 - [[DevContainer]]
 - [[Git]]
+- [[Nginx]]
 - [[Kubernetes]]
 
 ---
