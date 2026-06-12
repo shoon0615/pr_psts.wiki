@@ -20,9 +20,15 @@
 ## Backend
 
 - [[Spring]]
+- [[Monorepo]]
+- [[Design Pattern]]
 - [[Security]]
 - [[JWT]]
+- [[JPA]]
+- [[QueryDSL]]
 - [[Prisma]]
+- [[Supabase]]
+- [[NestJS]]
 
 ---
 
@@ -30,6 +36,7 @@
 
 - [[PostgreSQL]]
 - [[MySQL]]
+- [[Oracle]]
 - [[Redis]]
 
 ---
