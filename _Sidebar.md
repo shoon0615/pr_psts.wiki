@@ -46,6 +46,7 @@
 - [[Docker]]
 - [[DevContainer]]
 - [[Git]]
+- [[Nginx]]
 - [[Kubernetes]]
 
 ---
