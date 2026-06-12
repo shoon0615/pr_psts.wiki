@@ -1,38 +1,13 @@
-## Navigation
+---
 
-← [[Home]]
+## Wiki Guide
 
-### Frontend
+이 Wiki는 기술 학습과 복습을 위한 개인 기술 교재입니다.
 
-* [[Next.js]]
-* [[TypeScript]]
+- 핵심 요약
+- 주요 기능
+- 실무 패턴
+- 주의사항
+- 스니핏
 
-### Architecture
-
-* [[Architecture]]
-* [[Query]]
-* [[Search]]
-* [[Form]]
-* [[State]]
-
-### Authentication
-
-* [[Auth]]
-
-### Backend
-
-* [[Json Server]]
-* [[Prisma]]
-* [[NestJS]]
-* [[Spring Boot]]
-
-### Quality
-
-* [[Testing]]
-* [[Deployment]]
-
-### Examples
-
-* [[Snack]]
-* [[Member]]
-* [[Board]]
+Last updated: 2026-06-12
