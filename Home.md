@@ -61,6 +61,7 @@ FAQ
 ## DB
 
 - [[PostgreSQL]]
+- [[MySQL]]
 - [[Redis]]
 
 ## Engineering
@@ -70,6 +71,7 @@ FAQ
 - [[TDD]]
 - [[MSW]]
 - [[Playwright]]
+- [[Cypress]]
 
 ---
 
