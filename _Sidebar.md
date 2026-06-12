@@ -20,8 +20,6 @@
 </div>
 </details>
 
----
-
 <details>
 <summary>Backend</summary>
 <div markdown="1">
@@ -40,8 +38,6 @@
 </div>
 </details>
 
----
-
 <details>
 <summary>DB</summary>
 <div markdown="1">
@@ -54,8 +50,6 @@
 </div>
 </details>
 
----
-
 <details>
 <summary>Message</summary>
 <div markdown="1">
@@ -66,8 +60,6 @@
 
 </div>
 </details>
-
----
 
 <details>
 <summary>Infra</summary>
@@ -81,8 +73,6 @@
 
 </div>
 </details>
-
----
 
 <details>
 <summary>Engineering</summary>
