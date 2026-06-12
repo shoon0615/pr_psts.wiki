@@ -1,62 +1,89 @@
-실무 기준 CRUD + Auth 프로젝트 문서
+# Home
 
-## 기술 스택
+개발 기술을 공부하고, 필요할 때 빠르게 복습하기 위한 개인 기술 Wiki입니다.
 
-- Next.js App Router
-- TypeScript
-- TanStack Query
-- RHF
-- Zod
-- Auth.js
-- Zustand
-- Prisma
-- shadcn/ui
+이 Wiki는 특정 프로젝트 기록이 아니라 기본 개념, 실무 판단 기준, 주의사항, 스니핏을 정리하는 기술 교재형 문서를 목표로 합니다.
 
 ---
 
-## Getting Started
+## 문서 작성 방향
 
-- [Next.js](./Next.js)
-- [TypeScript](./TypeScript)
-
----
-
-## Architecture
-
-- [Architecture](./Architecture)
-- [Query](./Query)
-- [Search](./Search)
-- [Form](./Form)
-- [State](./State)
+- 공식문서를 그대로 옮기지 않는다.
+- 개념보다 암기하기 쉬운 구조를 우선한다.
+- 요약, 기능, 실무 패턴, 주의사항, 스니핏을 중심으로 작성한다.
+- 몇 달 뒤 다시 봐도 5분 안에 핵심을 복구할 수 있게 작성한다.
+- 코드 예제는 최소 단위와 실무 단위로 나누어 작성한다.
 
 ---
 
-## Authentication
+## 문서 기본 구조
 
-- [Auth](./Auth)
+```txt
+기술 설명
+↓
+주요 기능
+↓
+핵심 개념
+↓
+동작 흐름
+↓
+실무에서 많이 사용하는 기능
+↓
+주의사항
+↓
+실무 패턴 / 스니핏
+↓
+FAQ
+↓
+심화 주제
+```
+
+---
+
+## Frontend
+
+- [[React]]
+- [[TypeScript]]
+- [[Next.js]]
+- [[React Query]]
+- [[RHF]]
+- [[Zod]]
+- [[Auth.js]]
+- [[Zustand]]
 
 ---
 
 ## Backend
 
-- [Prisma](./Prisma)
+- [[Spring]]
+- [[Security]]
+- [[JWT]]
+- [[Prisma]]
 
 ---
 
-## Testing
+## Infra
 
-- [Testing](./Testing)
-
----
-
-## Deployment
-
-- [Deployment](./Deployment)
+- [[Docker]]
+- [[Git]]
+- [[DevContainer]]
 
 ---
 
-## Example Projects
+## 우선 작성 순서
 
-- [Snack CRUD](./Snack-CRUD)
-- [Member CRUD](./Member-CRUD)
-- [Board CRUD](./Board-CRUD)
+1. React
+2. TypeScript
+3. Next.js
+4. React Query
+5. RHF
+6. Zod
+7. Auth.js
+8. Zustand
+9. Spring
+10. Security
+11. JWT
+12. Prisma
+13. Docker
+14. Git
+15. DevContainer
