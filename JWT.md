@@ -84,7 +84,7 @@ Signature
 
 ### Payload
 
-사용 예
+사용 예시:
 
 ```txt
 userId
