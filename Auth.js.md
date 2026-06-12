@@ -1,5 +1,3 @@
-# Auth.js
-
 Next.js 환경에서 인증(Authentication)을 구현하기 위한 라이브러리
 
 ---
