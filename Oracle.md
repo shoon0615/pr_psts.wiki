@@ -29,27 +29,12 @@ Oracle을 이해하기 위한 핵심 개념
 
 ---
 
-## 동작 흐름
-
-```txt
-Application
-↓
-JDBC / ORM
-↓
-Oracle
-```
-
----
-
 ## 이것만 기억하기
 
 ```txt
 Sequence
-
 Transaction
-
 Index
-
 Execution Plan
 ```
 
