@@ -54,24 +54,24 @@ FAQ
 ## Backend
 
 - [[Spring]]
+- [[Monorepo]]
+- [[Design Pattern]]
 - [[Security]]
 - [[JWT]]
+- [[JPA]]
+- [[QueryDSL]]
 - [[Prisma]]
+- [[Supabase]]
+- [[NestJS]]
+
+---
 
 ## DB
 
 - [[PostgreSQL]]
 - [[MySQL]]
+- [[Oracle]]
 - [[Redis]]
-
-## Engineering
-
-- [[Architecture]]
-- [[Testing]]
-- [[TDD]]
-- [[MSW]]
-- [[Playwright]]
-- [[Cypress]]
 
 ---
 
@@ -81,3 +81,14 @@ FAQ
 - [[DevContainer]]
 - [[Git]]
 - [[Kubernetes]]
+
+---
+
+## Engineering
+
+- [[Architecture]]
+- [[Testing]]
+- [[TDD]]
+- [[MSW]]
+- [[Playwright]]
+- [[Cypress]]
