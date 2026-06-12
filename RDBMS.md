@@ -120,8 +120,6 @@ idx_users_email
 ON users(email);
 ```
 
----
-
 사용 예시:
 
 ```txt id="hjlwm2"
