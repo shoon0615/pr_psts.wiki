@@ -29,6 +29,7 @@
 ## DB
 
 - [[PostgreSQL]]
+- [[MySQL]]
 - [[Redis]]
 
 ---
@@ -49,3 +50,4 @@
 - [[TDD]]
 - [[MSW]]
 - [[Playwright]]
+- [[Cypress]]
