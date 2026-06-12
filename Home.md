@@ -58,30 +58,24 @@ FAQ
 - [[JWT]]
 - [[Prisma]]
 
+## DB
+
+- [[PostgreSQL]]
+- [[Redis]]
+
+## Engineering
+
+- [[Architecture]]
+- [[Testing]]
+- [[TDD]]
+- [[MSW]]
+- [[Playwright]]
+
 ---
 
 ## Infra
 
 - [[Docker]]
-- [[Git]]
 - [[DevContainer]]
-
----
-
-## 우선 작성 순서
-
-1. React
-2. TypeScript
-3. Next.js
-4. React Query
-5. RHF
-6. Zod
-7. Auth.js
-8. Zustand
-9. Spring
-10. Security
-11. JWT
-12. Prisma
-13. Docker
-14. Git
-15. DevContainer
+- [[Git]]
+- [[Kubernetes]]
