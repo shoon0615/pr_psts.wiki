@@ -16,7 +16,6 @@
 - [[Zod]]
 - [[Auth.js]]
 - [[Zustand]]
-- [[Zustand2]]
 
 </div>
 </details>
